@@ -1,0 +1,169 @@
+# Copyright (C) 2026 Gatemi
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatemi Carrier Shipping 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gatemi-carrier-shipping\n"
+"Last-Translator: Gatemi <support@gatemi.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-01T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-01-01T00:00:00+00:00\n"
+"X-Generator: bin/i18n/build.php\n"
+"X-Domain: gatemi-carrier-shipping\n"
+
+#: includes/class-gmcsf-admin.php:152
+msgid "A full ship-from address rather than a ZIP code alone"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:156
+msgid "A log of every carrier request"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:48 includes/class-gmcsf-admin.php:49 includes/class-gmcsf-admin.php:117
+msgid "Carrier Shipping"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:154
+msgid "Combined-weight packing and a box catalog in your own units"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:153
+msgid "Every quoted service offered, with a catalog to rename them and add markups"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:141
+msgid "Five digits. Left empty, the store address is used."
+msgstr ""
+
+#. Author of the plugin
+#: gatemi-carrier-shipping.php
+msgid "Gatemi"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: gatemi-carrier-shipping.php
+msgid "Gatemi Carrier Shipping"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:149
+msgid "Gatemi Carrier Shipping for WooCommerce is a separate plugin, sold on gatemi.com, for shops that quote more than one carrier. It adds:"
+msgstr ""
+
+#: gatemi-carrier-shipping.php:69
+msgid "Gatemi Carrier Shipping is standing down: the full edition (Gatemi Carrier Shipping for WooCommerce) is active and quotes carriers itself. You can deactivate the free edition."
+msgstr ""
+
+#: gatemi-carrier-shipping.php:56
+msgid "Gatemi Carrier Shipping requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-gmcsf-method.php:28
+msgid "Live USPS rates with your own USPS account — the cheapest service that can carry the order. Credentials live under WooCommerce → Carrier Shipping."
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:119
+msgid "Live USPS rates with your own USPS account: create a free app in the USPS Developer Portal (developer.usps.com), paste its credentials here once, then add the \"USPS (Gatemi)\" method to any shipping zone. Shoppers see the cheapest USPS service that can carry their order."
+msgstr ""
+
+#. Description of the plugin
+#: gatemi-carrier-shipping.php
+msgid "Live USPS shipping rates at checkout with your own USPS account — the cheapest service for the order, quoted straight from apis.usps.com."
+msgstr ""
+
+#: includes/class-gmcsf-method.php:33
+msgid "Method title"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:134
+msgid "Never shown again after saving. Leave the mask in place to keep the stored secret."
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:155
+msgid "Retail counter pricing, insurance and signature confirmation"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:145
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:158
+msgid "See Gatemi Carrier Shipping for WooCommerce"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:72
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:138
+msgid "Ship-from ZIP code"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:148
+msgid "Shipping with more than USPS"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:151
+msgid "UPS, FedEx, Australia Post and Canada Post beside USPS, each on your own carrier account"
+msgstr ""
+
+#: includes/class-gmcsf-method.php:35 includes/class-gmcsf-method.php:38
+msgid "USPS"
+msgstr ""
+
+#: includes/class-gmcsf-method.php:27
+msgid "USPS (Gatemi)"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:359
+msgid "USPS First-Class Package International"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:352
+msgid "USPS Ground Advantage"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:355
+msgid "USPS Media Mail"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:356
+msgid "USPS Parcel Select"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:353
+msgid "USPS Priority Mail"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:354
+msgid "USPS Priority Mail Express"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:358
+msgid "USPS Priority Mail Express International"
+msgstr ""
+
+#: includes/class-gmcsf-usps.php:357
+msgid "USPS Priority Mail International"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:127
+msgid "USPS consumer key"
+msgstr ""
+
+#: includes/class-gmcsf-admin.php:131
+msgid "USPS consumer secret"
+msgstr ""
+
+#. Author URI of the plugin
+#: gatemi-carrier-shipping.php
+msgid "https://gatemi.com/"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: gatemi-carrier-shipping.php
+msgid "https://wordpress.org/plugins/gatemi-carrier-shipping/"
+msgstr ""
+
